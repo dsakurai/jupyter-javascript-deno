@@ -1,0 +1,14 @@
+{
+  "name": "Deno",
+  "build": {
+    "dockerfile": "Dockerfile",
+  },
+  "extensions": [
+    "denoland.vscode-deno",
+    "ms-toolsai.jupyter",
+  ],
+  "features": {
+    "ghcr.io/devcontainers/features/nix:1": {}
+  },
+  "postCreateCommand": ".devcontainer/postCreate.sh"
+}

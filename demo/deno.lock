@@ -1,0 +1,11 @@
+{
+  "version": "5",
+  "specifiers": {
+    "npm:vega-lite-api@*": "6.0.0"
+  },
+  "npm": {
+    "vega-lite-api@6.0.0": {
+      "integrity": "sha512-BQWkFwmXFSbgRGsecoeTtsdsmxN0W95ei8NlaRQcdSVSB8C4qXoGr8R9o2yAbiIsCv78C5SVbqK5VJUZdxyzPA=="
+    }
+  }
+}
